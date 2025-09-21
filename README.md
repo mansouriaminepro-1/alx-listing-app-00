@@ -1,24 +1,6 @@
-## The project title: ALX Listing App.
-## Description 
-The ALX Listing App project aims to scaffold and lay the foundational structure for a modern Airbnb clone. This initial milestone focuses on setting up a well-organized and scalable codebase using Next.js, TypeScript, TailwindCSS, and ESLint. By establishing a clean folder structure, reusable components, and adhering to best practices, the project ensures a solid starting point for building a dynamic, responsive, and user-friendly property listing page.
-## Project structure
-the purpose of the components/, interfaces/, constants/, and public/assets directories. 
-
-components/common/Card.tsx: This file will define a reusable Card component that will be used across the project to display information about various properties.
-
-components/common/Button.tsx: This file will define a reusable Button component, which will be used for actions like “Book Now,” “Details,” etc.
-
-interfaces/index.ts: Define all TypeScript interfaces related to the project. Start by creating placeholder interfaces for CardProps and ButtonProps.
-
-constants/index.ts: Set up constants to store any reusable data or strings such as API URLs, configuration settings, or UI text.
-
-public/assets: place the necessary images and SVG files that will be used across the project (such as placeholder property images).
-
-## How to run the project locally
-
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
-### Getting Started
+## Getting Started
 
 First, run the development server:
 
@@ -42,7 +24,7 @@ The `pages/api` directory is mapped to `/api/*`. Files in this directory are tre
 
 This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-### Learn More
+## Learn More
 
 To learn more about Next.js, take a look at the following resources:
 
@@ -51,7 +33,7 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### Deploy on Vercel
+## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
